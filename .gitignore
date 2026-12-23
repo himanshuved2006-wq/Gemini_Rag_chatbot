@@ -1,0 +1,31 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated vector databases
+faiss_index/
+vectorstore/
+
+# Local uploaded files (only if they contain private uploads)
+# files/
